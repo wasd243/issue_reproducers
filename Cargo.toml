@@ -5,3 +5,5 @@ edition = "2024"
 publish = false
 
 [dependencies]
+proc-macro2 = "=1.0.107"
+quote = "=1.0.47"
